@@ -4,6 +4,9 @@ project:
   render:
     - "**/*.qmd"
     - "!website-redesign-review.md"
+  # statistikas R package docs (pkgdown), built by statistikas/data-raw/publish_site.R
+  resources:
+    - "statistikas/"
 
 execute:
   cache: true
